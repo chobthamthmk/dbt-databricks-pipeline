@@ -1,5 +1,6 @@
 # Production Job Postings Pipeline (v2) - dbt + Databricks
 
+
 ![P2 pipeline architecture](img/p2_pipeline.png)
 
 A production dbt pipeline on **Databricks** over 843,097 raw job-posting scrapes, rebuilt nightly by a scheduled job with zero secrets.
@@ -75,7 +76,7 @@ The marts keep each job's **latest** scrape — the snapshot table keeps **every
 
 Structure, tests, and column descriptions were written along the way — the docs site is a rendering of work already done:
 
-**→ [lukebarousse.github.io/dbt_Analytics_Engineering_Course/project2/](https://lukebarousse.github.io/dbt_Analytics_Engineering_Course/project2/)**
+**→ [https://chobthamthmk.github.io/dbt-databricks-pipeline/](https://chobthamthmk.github.io/dbt-databricks-pipeline/)**
 
 The site shows:
 
